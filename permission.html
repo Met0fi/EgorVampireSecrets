@@ -2,21 +2,24 @@
 <html lang="ru" data-page="permission">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; connect-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'sha384-D2ewswFCBq2AprqnZLfX9PP57o5NH/aviFAkUAqCr1qkQKF6EFpJS4oALuUJuz1l' 'sha384-DduuKZ1ZK4Whc5+x4HWwxfhLmzDSSb9p/oPtiUuU07B9eB9prk2MSFkS3pesTPeL' https://met0fi.github.io/EgorVampireSecrets/fracture.js 'sha384-u37fzwO3E9uznwpcXd/IMZj328brG02aJ3KcqHjSXvuiqEeGrVsGc8t1kZSb05nV' https://met0fi.github.io/EgorVampireSecrets/script.js; script-src-attr 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vamprie?02</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="break.css?v=2">
-<script src="fracture.js?v=2" defer></script>
-<script src="script.js?v=2" defer></script>
-</head>
+<link rel="stylesheet" href="style.css?v=cef1d6" integrity="sha384-7Hmq2nSy2U94JnDqEjO7worG36Y9fHqmNZnEvU2dtfZENPBhpp9K/Lz1OMxG9IDd">
+<link rel="stylesheet" href="break.css?v=32af5b" integrity="sha384-SZv1rKvMrLDHjttx+1+CDSoIJaAzR7nSpgV+nXglC7yPZtag0PMdIC+WzaqprP7Y">
+<script src="fracture.js?v=da6edb" integrity="sha384-DduuKZ1ZK4Whc5+x4HWwxfhLmzDSSb9p/oPtiUuU07B9eB9prk2MSFkS3pesTPeL" defer></script>
+<script src="script.js?v=db7992" integrity="sha384-u37fzwO3E9uznwpcXd/IMZj328brG02aJ3KcqHjSXvuiqEeGrVsGc8t1kZSb05nV" defer></script>
+<link rel="stylesheet" href="egif.css?v=7cb81e" integrity="sha384-7Yh7tboo1FtvCM7A6gn8dQCkub8vy9lUMU8QSmOTwSARm1ocG04orhEQHC45tVqx"></head>
 <body>
+<a class="return-link" id="returnLink" href="index.html">index.html</a>
 <main class="permission-stage" id="permissionStage" hidden></main>
-<script>
-(function () {
+<script>(function () {
   var stage = document.getElementById("permissionStage");
   var special = new URLSearchParams(location.search).get("burst") === "1";
   if (!stage || !special) return;
+  document.getElementById("returnLink").hidden=true;
   stage.hidden = false;
   var pulse = document.createElement("button");
   pulse.type = "button";
@@ -48,16 +51,15 @@
     if (tries >= 3) {
       try { sessionStorage.setItem("egor02_permission_done", "1"); } catch (error) {}
       var back = new URLSearchParams(location.search).get("return");
-      location.replace(back || "index.html");
+      location.replace(['badbat.html', 'bats.html', 'cake.html', 'carmilla.html', 'fangs.html', 'glaza.html', 'guestbook.html', 'i.html', 'index.html', 'kisiljevo.html', 'kitchen.html', 'ledger.html', 'log.html', 'memories.html', 'old.html', 'oven.html', 'stop.html', 'teeth.html', 'wrong.html', 'you.html'].includes(back) ? back : "index.html");
       return;
     }
-    closeTimer = window.setTimeout(function () { stage.remove(); }, 2500);
+    closeTimer = window.setTimeout(function () { stage.remove(); document.getElementById("returnLink").hidden=false; }, 2500);
   });
   window.addEventListener("pagehide", function () {
     window.clearTimeout(closeTimer);
     stage.remove();
   });
-})();
-</script>
+})();</script>
 </body>
 </html>

@@ -2,43 +2,17 @@
 <html lang="ru" data-page="night">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; connect-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self' 'sha384-8ExJ2d2m/5oFnveVYv4AEZewRkdAUUZNlbf8RG8bzLoAXO5gTPmxNJtg1ICIZ9J/'; script-src 'sha384-bXtTC8UdTsy40j1kbOt5jlh9cKGIpYbQ6KAVaHe+D0JvOeJ6PyqVMSF33meogqgS' 'sha384-DduuKZ1ZK4Whc5+x4HWwxfhLmzDSSb9p/oPtiUuU07B9eB9prk2MSFkS3pesTPeL' https://met0fi.github.io/EgorVampireSecrets/fracture.js 'sha384-u37fzwO3E9uznwpcXd/IMZj328brG02aJ3KcqHjSXvuiqEeGrVsGc8t1kZSb05nV' https://met0fi.github.io/EgorVampireSecrets/script.js; script-src-attr 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vamprie?02</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="break.css?v=2">
-<style>
-html,body{background:#07040a;overflow:hidden}
-.wallpaper{filter:contrast(2.4) saturate(0.2) hue-rotate(40deg);opacity:.35}
-.wreck{
-  font-family:"Times New Roman",serif;
-  color:#8a7a86;
-  font-size:13px;
-  line-height:1.35;
-  padding:18px 22px 70px;
-  max-width:420px;
-}
-.wreck p{margin:0 0 11px;transform:skewX(-2deg)}
-.wreck p:nth-child(2){letter-spacing:.18em;color:#3a3038}
-.wreck p:nth-child(3){font-size:22px;color:#2a1014}
-.wreck a{color:#b6a4aa}
-.theendq{
-  position:fixed;
-  right:14px;
-  bottom:10px;
-  margin:0;
-  font-family:"Comic Sans MS","Comic Sans",cursive;
-  font-size:13px;
-  color:#c9b7a0;
-  letter-spacing:.04em;
-}
-#slice{
-  position:fixed;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.55;
-}
-</style>
-<script src="fracture.js?v=2" defer></script>
-<script src="script.js?v=2" defer></script>
-</head>
+<link rel="stylesheet" href="style.css?v=cef1d6" integrity="sha384-7Hmq2nSy2U94JnDqEjO7worG36Y9fHqmNZnEvU2dtfZENPBhpp9K/Lz1OMxG9IDd">
+<link rel="stylesheet" href="break.css?v=32af5b" integrity="sha384-SZv1rKvMrLDHjttx+1+CDSoIJaAzR7nSpgV+nXglC7yPZtag0PMdIC+WzaqprP7Y">
+<style>html,body{background:#07040a;overflow:hidden}.wallpaper{filter:contrast(2.4) saturate(0.2) hue-rotate(40deg);opacity:.35}.wreck{font-family:"Times New Roman",serif;color:#8a7a86;font-size:13px;line-height:1.35;padding:18px 22px 70px;max-width:420px}.wreck p{margin:0 0 11px;transform:skewX(-2deg)}.wreck p:nth-child(2){letter-spacing:.18em;color:#3a3038}.wreck p:nth-child(3){font-size:22px;color:#2a1014}.wreck a{color:#b6a4aa}.theendq{position:fixed;right:14px;bottom:10px;margin:0;font-family:"Comic Sans MS","Comic Sans",cursive;font-size:13px;color:#c9b7a0;letter-spacing:.04em}#slice{position:fixed;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.55}</style>
+<script src="fracture.js?v=da6edb" integrity="sha384-DduuKZ1ZK4Whc5+x4HWwxfhLmzDSSb9p/oPtiUuU07B9eB9prk2MSFkS3pesTPeL" defer></script>
+<script src="script.js?v=db7992" integrity="sha384-u37fzwO3E9uznwpcXd/IMZj328brG02aJ3KcqHjSXvuiqEeGrVsGc8t1kZSb05nV" defer></script>
+<link rel="stylesheet" href="egif.css?v=7cb81e" integrity="sha384-7Yh7tboo1FtvCM7A6gn8dQCkub8vy9lUMU8QSmOTwSARm1ocG04orhEQHC45tVqx"></head>
 <body>
 <div class="wallpaper" aria-hidden="true"></div>
 <canvas id="slice"></canvas>
@@ -51,37 +25,6 @@ html,body{background:#07040a;overflow:hidden}
 </div>
 <audio id="brokenSound" src="assets/Shagi8.mp3" preload="auto"></audio>
 <p class="theendq">03:18 / файл повреждён</p>
-<script>
-(function(){
-  try{
-    localStorage.setItem("egor02_rift","8");
-    document.documentElement.dataset.rift="8";
-  }catch(e){}
-  var c=document.getElementById("slice");
-  if(!c) return;
-  var w=innerWidth,h=innerHeight;
-  c.width=w;c.height=h;
-  var x=c.getContext("2d");
-  x.fillStyle="#11060c";
-  x.fillRect(0,0,w,h);
-  for(var y=0;y<h;y+=3){
-    var g=20+(y*17)%180;
-    x.fillStyle="rgba("+(40+(y%70))+",8,16,.35)";
-    x.fillRect((y*13)%w, y, 80+(y%140), 2);
-    x.fillStyle="rgba("+g+",20,30,.25)";
-    x.fillRect(0,y,w*(.2+(y%9)/20),1);
-  }
-})();
-(function(){
-  var played = false;
-  var sound = document.getElementById("brokenSound");
-  document.addEventListener("click", function () {
-    if (played) return;
-    played = true;
-    if (sound) { sound.currentTime = 0; sound.play().catch(function(){}); }
-  }, { once: true });
-})();
-</script>
+<script>!function(){try{localStorage.setItem("egor02_rift","8"),document.documentElement.dataset.rift="8"}catch(_5feceb){}var _5feceb=document.getElementById("slice");if(_5feceb){var _6b86b2=innerWidth,_d4735e=innerHeight;_5feceb.width=_6b86b2,_5feceb.height=_d4735e;var _4e0740=_5feceb.getContext("2d");_4e0740.fillStyle="#11060c",_4e0740.fillRect(0,0,_6b86b2,_d4735e);for(var _4b2277=0;_4b2277<_d4735e;_4b2277+=3){var _ef2d12=20+17*_4b2277%180;_4e0740.fillStyle="rgba("+(40+_4b2277%70)+",8,16,.35)",_4e0740.fillRect(13*_4b2277%_6b86b2,_4b2277,80+_4b2277%140,2),_4e0740.fillStyle="rgba("+_ef2d12+",20,30,.25)",_4e0740.fillRect(0,_4b2277,_6b86b2*(.2+_4b2277%9/20),1)}}}(),function(){var _5feceb=!1,_6b86b2=document.getElementById("brokenSound");document.addEventListener("click",(function(){_5feceb||(_5feceb=!0,_6b86b2&&(_6b86b2.currentTime=0,_6b86b2.play().catch((function(){}))))}),{once:!0})}();</script>
 </body>
 </html>
-

@@ -2,38 +2,36 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; connect-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'sha384-DduuKZ1ZK4Whc5+x4HWwxfhLmzDSSb9p/oPtiUuU07B9eB9prk2MSFkS3pesTPeL' https://met0fi.github.io/EgorVampireSecrets/fracture.js 'sha384-u37fzwO3E9uznwpcXd/IMZj328brG02aJ3KcqHjSXvuiqEeGrVsGc8t1kZSb05nV' https://met0fi.github.io/EgorVampireSecrets/script.js; script-src-attr 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ledger.htm</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="break.css?v=2">
-<script src="fracture.js?v=2" defer></script>
-<script src="script.js?v=2" defer></script>
-</head>
+<link rel="stylesheet" href="style.css?v=cef1d6" integrity="sha384-7Hmq2nSy2U94JnDqEjO7worG36Y9fHqmNZnEvU2dtfZENPBhpp9K/Lz1OMxG9IDd">
+<link rel="stylesheet" href="break.css?v=32af5b" integrity="sha384-SZv1rKvMrLDHjttx+1+CDSoIJaAzR7nSpgV+nXglC7yPZtag0PMdIC+WzaqprP7Y">
+<script src="fracture.js?v=da6edb" integrity="sha384-DduuKZ1ZK4Whc5+x4HWwxfhLmzDSSb9p/oPtiUuU07B9eB9prk2MSFkS3pesTPeL" defer></script>
+<script src="script.js?v=db7992" integrity="sha384-u37fzwO3E9uznwpcXd/IMZj328brG02aJ3KcqHjSXvuiqEeGrVsGc8t1kZSb05nV" defer></script>
+<link rel="stylesheet" href="egif.css?v=7cb81e" integrity="sha384-7Yh7tboo1FtvCM7A6gn8dQCkub8vy9lUMU8QSmOTwSARm1ocG04orhEQHC45tVqx"></head>
 <body>
 <div class="wallpaper" aria-hidden="true"></div>
 <main class="dir-page ledger-page">
   <h1>ledger.htm</h1>
-  <p>четыре листа. порядок не важен. я перепутал закладки, сорян.</p>
   <div class="ledger-pages" aria-label="листы">
     <button class="ledger-tab" type="button" data-ledger-page="1">лист 01<br><span>кисилево</span></button>
     <button class="ledger-tab" type="button" data-ledger-page="2">лист 02<br><span>рапорт</span></button>
     <button class="ledger-tab" type="button" data-ledger-page="3">лист 03<br><span>ящик</span></button>
     <button class="ledger-tab" type="button" data-ledger-page="4">лист 04<br><span>день</span></button>
   </div>
-  <p id="ledgerStatus" class="fragment">листов просмотрено: 0 из 4</p>
-  <p id="ledgerScrap" class="fragment" aria-live="polite">листы текстом внутрь.</p>
-  <p id="ledgerLock" class="ledger-lock" hidden>остальные сначала переверни</p>
+  <p id="ledgerScrap" class="fragment" aria-live="polite"></p>
   <form class="paste ledger-form" id="ledgerForm">
     <p><label>год из рапорта<br><input name="year" inputmode="numeric" maxlength="4" autocomplete="off"></label></p>
     <p><label>фамилия чиновника<br><input name="name" maxlength="32" autocomplete="off"></label></p>
     <p><label>что лежало в ящике<br><input name="word" maxlength="32" autocomplete="off"></label></p>
     <p><label>день без года<br><input name="date" maxlength="8" autocomplete="off"></label></p>
-    <p><button class="btn3d" type="submit">сверить листы</button> <span class="flash" id="ledgerFlash"></span></p>
+    <p><button class="btn3d" type="submit">сверить</button> <span class="flash" id="ledgerFlash"></span></p>
   </form>
-  <p id="ledgerNext" hidden><a href="commits.html">cvs нормально отвечает</a></p>
+  <p id="ledgerNext" hidden><a href="commits.html">cvs log</a></p>
   <p><a href="index.html">index</a> · <a href="guestbook.html">guestbook</a></p>
 </main>
 </body>
 </html>
-
